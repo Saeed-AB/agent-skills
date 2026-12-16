@@ -1,9 +1,47 @@
 # agent-skills
 Reusable AI agent skills for writing, development, and productivity.
 
+[Web project plan](PLAN.md)
+
 ## Skill catalog
 
-- [Human Writing Reviewer](skills/human-writing-reviewer/SKILL.md) — analyze and improve Arabic and English writing.
+- [accessibility-audit](skills/accessibility-audit/SKILL.md)
+- [anti-ai-generic-design](skills/anti-ai-generic-design/SKILL.md)
+- [arabic-premium-design](skills/arabic-premium-design/SKILL.md)
+- [audit-as-a11y-eng](skills/audit-as-a11y-eng/SKILL.md)
+- [audit-as-backend-eng](skills/audit-as-backend-eng/SKILL.md)
+- [audit-as-design-eng](skills/audit-as-design-eng/SKILL.md)
+- [audit-as-dx-eng](skills/audit-as-dx-eng/SKILL.md)
+- [audit-as-frontend-eng](skills/audit-as-frontend-eng/SKILL.md)
+- [audit-as-perf-eng](skills/audit-as-perf-eng/SKILL.md)
+- [audit-as-prod-readiness](skills/audit-as-prod-readiness/SKILL.md)
+- [audit-as-repo-maintainer](skills/audit-as-repo-maintainer/SKILL.md)
+- [audit-as-structural-eng](skills/audit-as-structural-eng/SKILL.md)
+- [audit-as-ux-eng](skills/audit-as-ux-eng/SKILL.md)
+- [design-critique](skills/design-critique/SKILL.md)
+- [design-elevation](skills/design-elevation/SKILL.md)
+- [design-ops](skills/design-ops/SKILL.md)
+- [design-systems](skills/design-systems/SKILL.md)
+- [emil-design-engineering](skills/emil-design-engineering/SKILL.md)
+- [frontend-design](skills/frontend-design/SKILL.md)
+- [full-audit](skills/full-audit/SKILL.md)
+- [human-writing-reviewer](skills/human-writing-reviewer/SKILL.md)
+- [image-art-direction](skills/image-art-direction/SKILL.md)
+- [interaction-design](skills/interaction-design/SKILL.md)
+- [journey-mapping](skills/journey-mapping/SKILL.md)
+- [landing-page-cro](skills/landing-page-cro/SKILL.md)
+- [make-interfaces-feel-better](skills/make-interfaces-feel-better/SKILL.md)
+- [react-composition-patterns](skills/react-composition-patterns/SKILL.md)
+- [shadcn-workflow](skills/shadcn-workflow/SKILL.md)
+- [skill-router](skills/skill-router/SKILL.md)
+- [ui-direction-selection](skills/ui-direction-selection/SKILL.md)
+- [ux-research](skills/ux-research/SKILL.md)
+- [ux-strategy](skills/ux-strategy/SKILL.md)
+- [ux-writing](skills/ux-writing/SKILL.md)
+- [vercel-react-best-practices](skills/vercel-react-best-practices/SKILL.md)
+- [visual-quality-reviewer](skills/visual-quality-reviewer/SKILL.md)
+- [web-animation-design](skills/web-animation-design/SKILL.md)
+- [web-design-guidelines](skills/web-design-guidelines/SKILL.md)
 
 ## Installation
 
