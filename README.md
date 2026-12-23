@@ -3,7 +3,14 @@ Reusable AI agent skills for writing, development, and productivity.
 
 [Web project plan](PLAN.md)
 
+## Starting a new project
+
+With GitHub discovery enabled, select project-bootstrap before creating files and react-native-foundation for React Native or Expo. For manual installs include both skills and skill-router, including their subdirectories. Hosts must load these workflows for routing to apply. CI enforcement starts after the check is wired into the target project.
+
 ## Skill catalog
+
+- [project-bootstrap](skills/project-bootstrap/SKILL.md)
+- [react-native-foundation](skills/react-native-foundation/SKILL.md)
 
 - [accessibility-audit](skills/accessibility-audit/SKILL.md)
 - [anti-ai-generic-design](skills/anti-ai-generic-design/SKILL.md)

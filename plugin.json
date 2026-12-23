@@ -1,6 +1,6 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "agent-skills",
   "version": "1.0.0",
-  "description": "Reusable frontend design and writing review workflows."
+  "description": "Project setup, React Native and Expo engineering, frontend design and writing review workflows."
 }
