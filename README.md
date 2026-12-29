@@ -29,6 +29,7 @@ With GitHub discovery enabled, select project-bootstrap before creating files an
 - [design-elevation](skills/design-elevation/SKILL.md)
 - [design-ops](skills/design-ops/SKILL.md)
 - [design-systems](skills/design-systems/SKILL.md)
+- [design-system-expert](skills/design-system-expert/SKILL.md) — reference-driven original DESIGN.md, token checks and visual QA.
 - [emil-design-engineering](skills/emil-design-engineering/SKILL.md)
 - [frontend-design](skills/frontend-design/SKILL.md)
 - [full-audit](skills/full-audit/SKILL.md)
