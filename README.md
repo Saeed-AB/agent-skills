@@ -9,6 +9,14 @@ With GitHub discovery enabled, select project-bootstrap before creating files an
 
 ## Skill catalog
 
+- [mobile-design](skills/mobile-design/SKILL.md)
+- [ui-ux-pro-max](skills/ui-ux-pro-max/SKILL.md)
+- [react-native-design](skills/react-native-design/SKILL.md)
+- [mobile-android-design](skills/mobile-android-design/SKILL.md)
+- [expo-ui](skills/expo-ui/SKILL.md)
+- [agent-device](skills/agent-device/SKILL.md)
+- [mobile-design-quality-gate](skills/mobile-design-quality-gate/SKILL.md)
+
 - [expo-web-to-native](skills/expo-web-to-native/SKILL.md)
 - [expo-design-system](skills/expo-design-system/SKILL.md)
 - [expo-native-ui](skills/expo-native-ui/SKILL.md)
@@ -62,6 +70,17 @@ With GitHub discovery enabled, select project-bootstrap before creating files an
 - [web-design-guidelines](skills/web-design-guidelines/SKILL.md)
 
 ## Installation
+
+The mobile additions above the Expo migration guides are local checklists. For full third-party assets and scripts, install the upstream variant instead of its same-name checklist in the target workspace. Review the selected source before installation. The device CLI is separate.
+
+```sh
+npx skills add https://github.com/irahardianto/awesome-agv --skill mobile-design
+npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max
+npx skills add https://github.com/wshobson/agents --skill react-native-design
+npx skills add https://github.com/wshobson/agents --skill mobile-android-design
+npx skills add https://github.com/expo/skills --skill expo-ui
+npx skills add https://github.com/callstack/agent-device --skill agent-device
+```
 
 Copy the individual skill directory into `~/.agents/skills/` for Codex or `~/.claude/skills/` for Claude Code. Invoke by name; consult your agent documentation for supported locations.
 
