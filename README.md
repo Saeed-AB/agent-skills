@@ -9,6 +9,16 @@ With GitHub discovery enabled, select project-bootstrap before creating files an
 
 ## Skill catalog
 
+- [expo-web-to-native](skills/expo-web-to-native/SKILL.md)
+- [expo-design-system](skills/expo-design-system/SKILL.md)
+- [expo-native-ui](skills/expo-native-ui/SKILL.md)
+- [expo-router](skills/expo-router/SKILL.md)
+- [expo-data-fetching](skills/expo-data-fetching/SKILL.md)
+- [expo-animation](skills/expo-animation/SKILL.md)
+- [expo-dev-client](skills/expo-dev-client/SKILL.md)
+- [react-native-testing](skills/react-native-testing/SKILL.md)
+- [react-native-best-practices](skills/react-native-best-practices/SKILL.md)
+
 - [project-bootstrap](skills/project-bootstrap/SKILL.md)
 - [react-native-foundation](skills/react-native-foundation/SKILL.md)
 
