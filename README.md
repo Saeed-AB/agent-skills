@@ -9,6 +9,8 @@ With GitHub discovery enabled, select project-bootstrap before creating files an
 
 ## Skill catalog
 
+- [design-review-loop](skills/design-review-loop/SKILL.md) — web and mobile reference parity, Impeccable integration, density and regression tests.
+
 - [mobile-design](skills/mobile-design/SKILL.md)
 - [ui-ux-pro-max](skills/ui-ux-pro-max/SKILL.md)
 - [react-native-design](skills/react-native-design/SKILL.md)

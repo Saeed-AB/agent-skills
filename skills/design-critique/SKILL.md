@@ -15,3 +15,5 @@ Source project: cuellarfr/design-skills
 Upstream repository license: MIT; original author Carlos C.
 
 Follow instructions in the current project (especially AGENTS.md and existing UI components) over generic conventions. Do not claim to have run any tool, test, accessibility scan or design preview unless actually performed.
+
+Local integration: use design-review-loop and the installed Impeccable critique workflow when available. Separate visual inspection from detector counts and verify fixes with the same fixtures.

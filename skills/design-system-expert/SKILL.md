@@ -30,3 +30,5 @@ See [implementation.md](references/implementation.md) for input format. The chec
 - Support keyboard/focus, touch and readability; preserve Arabic text and sensible RTL ordering.
 - Verify every implemented state and route relevant to the request.
 - Never hide missing evidence, clipped content or known usability issues.
+
+Apply design-review-loop when moving from an approved reference to production. Keep shared tokens, interaction states and density variants in DESIGN.md. Record platform differences.

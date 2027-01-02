@@ -8,3 +8,5 @@ Map the primary task, frequency, entry point and return destination. Sketch the 
 Separate peer destinations from filters and actions. For 3–5 frequent peers prefer labeled bottom tabs with persistent selection and independent history. Keep filters near their list. Use a stack for detail and a sheet for short contextual edits. Map every web destination to a mobile route or document its omission. Preview the home, detail and input screens together.
 
 Original local checklist. For the full upstream skill see [irahardianto/awesome-agv](https://github.com/irahardianto/awesome-agv).
+
+Apply design-review-loop to the full journey. Approve secondary screens alongside home. Stress-test repeated cards with 20 realistic rows. Prefer a compact row, aligned values and searchable lists where meaningful. Keep expressive treatments for summaries.

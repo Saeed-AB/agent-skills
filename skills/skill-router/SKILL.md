@@ -15,3 +15,5 @@ For new or substantially redesigned web or mobile UI, select design-system-exper
 For a new software project start with project-bootstrap. Match the user's intent even if no manifests, AGENTS.md or explicit skill names exist. For React Native, Expo or Arabic mobile requests targeting that stack, also load react-native-foundation once. For existing mobile work select the mobile workflow directly. For mixed projects scope web rules to the web package. Respect planning-only requests.
 
 For mobile UI changes start mobile-design-quality-gate early and repeat before delivery. Use mobile-design for flows, ui-ux-pro-max for styling choices and react-native-design for implementation. Add mobile-android-design for Android and arabic-premium-design for RTL. Match Expo work to expo-web-to-native, expo-router, expo-design-system, expo-native-ui, expo-ui or expo-animation as needed. Use agent-device for runtime evidence when available.
+
+Route UI design, redesign, migrations and pre-release reviews on web and mobile through design-review-loop. Pair native work with mobile-design-quality-gate. Load the installed Impeccable plugin when available.
