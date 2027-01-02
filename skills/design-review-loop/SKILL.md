@@ -11,3 +11,5 @@ description: Review and implement approved web or native designs, including RTL,
 6. Report build, functional and visual results separately as PASS, FAIL or UNVERIFIED. Include revision, viewport, font scale, locale, evidence and known gaps. Never expose private data.
 
 Review selection sheets on mobile and compact web using the mobile-design selection sheet standard. Check field-local scope, single commit, multiple draft, Apply, bottom Cancel, Back and keyboard behavior.
+
+For migrations, reconcile the product PARITY.md against the original screens and write handlers. Compare the design and running build separately. Track explicit deferrals and unverified round trips. Block claims of full parity while behavior is missing or unverified.

@@ -7,7 +7,7 @@ description: Port React websites to native Expo apps.
 
 Inventory routes, browser globals, auth callbacks, CSS dependencies and data ownership.
 
-Record a per-screen checklist.
+Before drawing screens, use the [feature parity checklist](references/parity.md) to track behavior across web, prototype and installed app. Keep the matrix in the product repository. Rerun it before each release candidate.
 
 Extract pure domain functions and compare outputs against web fixtures.
 

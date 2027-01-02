@@ -11,3 +11,5 @@ description: Check mobile UI before implementation and before APK or iOS deliver
 See [acceptance cases](examples/cases.md).
 
 Use design-review-loop. Measure the visible Save rectangle against the actual IME bounds. Compare scroll offsets across tab switches. Inspect screenshots even if every selector passes. Check 20 items, multiline Arabic names, empty states and reduced motion.
+
+For migrations, reconcile the product PARITY.md against the original screens and write handlers. Compare the design and running build separately. Track explicit deferrals and unverified round trips. Block claims of full parity while behavior is missing or unverified.
