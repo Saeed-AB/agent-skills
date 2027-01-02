@@ -9,3 +9,5 @@ description: Review and implement approved web or native designs, including RTL,
 4. Implement reusable tokens and components. Preserve focus, back, drafts and tab position. Animate meaningful state changes and honor reduced motion.
 5. Exercise the [acceptance cases](examples/cases.md). Compare real captures against the approved design. Fix, recapture identical states, then check adjacent flows. Stop when verified or report specific blockers. Avoid cosmetic churn to improve a score.
 6. Report build, functional and visual results separately as PASS, FAIL or UNVERIFIED. Include revision, viewport, font scale, locale, evidence and known gaps. Never expose private data.
+
+Review selection sheets on mobile and compact web using the mobile-design selection sheet standard. Check field-local scope, single commit, multiple draft, Apply, bottom Cancel, Back and keyboard behavior.

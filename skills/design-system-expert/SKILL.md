@@ -32,3 +32,5 @@ See [implementation.md](references/implementation.md) for input format. The chec
 - Never hide missing evidence, clipped content or known usability issues.
 
 Apply design-review-loop when moving from an approved reference to production. Keep shared tokens, interaction states and density variants in DESIGN.md. Record platform differences.
+
+Use the mobile-design selection sheet standard for reusable mobile and compact web selectors. Define single and multiple modes, field-local scope, bottom Cancel, staged Apply, keyboard access and focus return. Keep behavior consistent on wide layouts.

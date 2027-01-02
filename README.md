@@ -9,6 +9,8 @@ With GitHub discovery enabled, select project-bootstrap before creating files an
 
 ## Skill catalog
 
+- [Selection sheet standard](skills/mobile-design/references/selection-sheets.md) for mobile and responsive web, including single selection, staged filters and dismissal.
+
 - [design-review-loop](skills/design-review-loop/SKILL.md) — web and mobile reference parity, Impeccable integration, density and regression tests.
 
 - [mobile-design](skills/mobile-design/SKILL.md)

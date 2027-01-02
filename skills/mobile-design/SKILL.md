@@ -10,3 +10,5 @@ Separate peer destinations from filters and actions. For 3–5 frequent peers pr
 Original local checklist. For the full upstream skill see [irahardianto/awesome-agv](https://github.com/irahardianto/awesome-agv).
 
 Apply design-review-loop to the full journey. Approve secondary screens alongside home. Stress-test repeated cards with 20 realistic rows. Prefer a compact row, aligned values and searchable lists where meaningful. Keep expressive treatments for summaries.
+
+For option fields and grouped filters follow the [selection sheet standard](references/selection-sheets.md). Use immediate single selection, staged multiple selection, a persistent Cancel action and local field scope.
